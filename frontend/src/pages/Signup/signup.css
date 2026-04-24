@@ -1,0 +1,58 @@
+.signup{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    width:500px;
+    margin:50px auto;
+    height:750px;
+    background-color: lightgrey;
+}
+.seller{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    width:500px;
+    margin:50px auto;
+    height:995px;
+    background-color: lightslategray;
+}
+.content{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+}
+.input{
+    width:300px;
+    height:40px;
+    border-radius:6px;
+    border:1px solid white;
+}
+.label{
+    font-size: 17px;
+    font-weight: 400;
+}
+.bottom{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top:25px;
+}
+.btn_submit{
+   width:160px;
+   height:40px; 
+   margin-left:10px;
+   border-radius: 6px;
+   font-size: 18px;
+   font-weight: 700;
+   border:1px solid darkslategray;
+   background-color: darkslategray;
+   color:white;
+}
+.link{
+    color:darkslategray;
+}

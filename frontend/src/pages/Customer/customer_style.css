@@ -1,0 +1,39 @@
+.navbar{
+    height:50px;
+    background-color: lightgray;
+    display:flex;
+    justify-content: flex-end;
+    gap:30px;
+}
+
+.link{
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 500;
+    font-size: 25px;
+    color:white;
+}
+
+.welcome_text{
+    font-size: 15px;
+    margin-top: 15px;
+    margin-left:15px;
+}
+.button{
+    width: 160px;
+    height: 40px;
+    margin-left: 10px;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: 700;
+    border: 1px solid darkslategray;
+    color: black; 
+    
+}
+.order-items{
+    border:1px solid lightgrey;
+    background-color:lightgrey;
+    margin:10px;
+    padding:15px;
+    border-radius:5px;
+}
